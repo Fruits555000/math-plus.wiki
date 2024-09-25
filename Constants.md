@@ -1,12 +1,12 @@
 # Constants
 ## Built-in Constants
 ### pi
-* returns $\pi$
+* returns $3.141...$  ($\pi$)
 ### huge
 * returns inf
 ## V1 Constants
 ### tau
-* returns $2 × \pi$
+* returns $6.283...$  ($2 × \pi$)
 ### e
 * returns $2.718...$ (Eulers Number)
 ### goldr
