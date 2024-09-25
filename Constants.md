@@ -1,0 +1,14 @@
+# Constants
+## V1 Constants
+### tau
+* returns $2 × \pi$
+### e
+* returns $2.718...$ (Eulers Number)
+### goldr
+* returns $1.618...$ (Golden Ratio)
+### sgoldr
+* returns $1.465...$ (Supergolden Ratio)
+### nan
+* returns nan
+### nhuge
+* returns -inf
