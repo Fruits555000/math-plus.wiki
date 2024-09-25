@@ -1,4 +1,9 @@
 # Constants
+## Built-in Constants
+### pi
+* returns $\pi$
+### huge
+* returns inf
 ## V1 Constants
 ### tau
 * returns $2 × \pi$
